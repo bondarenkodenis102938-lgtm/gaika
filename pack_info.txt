@@ -1,0 +1,22 @@
+# Сведения о сборке и источниках. Строки с # игнорируются.
+# Файл читается при каждом вопросе: правьте на ходу, перезапуск не нужен.
+# Всё, что здесь написано, Гайка считает фактом о вашем сервере. Поправьте то, что у вас иначе.
+
+== Сборка ==
+Название: TerraFirmaGreg-Modern (сокращённо TFG).
+Версия сборки на сервере: 0.13.19 (из MOTD сервера; обновляйте при обновлении сборки).
+Minecraft 1.20.1, загрузчик Forge 47.4.13.
+Суть: выживание TerraFirmaCraft (металлы, наковальня, сезоны, календарь) в связке с GregTech (машины, технологическая прогрессия).
+Модов на сервере: 216. По логам видно: FTB Quests, FTB Chunks, FTB Teams, FTB Essentials, Applied Energistics 2, Ad Astra (Луна, Марс, Венера, Меркурий, Glacio), Simple Voice Chat, Falling Trees.
+Мир создан типом tfc:overworld. Игроков до 5, это приватный сервер друзей.
+В сборке есть ресурспак TFC Anvil Helper: на наковальне видны числа шагов.
+
+== Важно про версии ==
+Это современная сборка на 1.20.1. Старые гайды для TFC 1.12, TerraFirmaCraft Classic или GT5/GTCE устарели: рецепты и механики там другие. Если источник про другую версию, предупреди об этом игрока и не выдавай его за факт.
+
+== Где искать (по приоритету) ==
+1. Официальная Wiki TFG Modern: https://wiki.terrafirmagreg.team/modern/en_us/
+2. Официальный Field Guide TFG Modern: https://terrafirmagreg-team.github.io/Field-Guide-Modern/en_us/ (для версии 0.13.19: релиз site-fg-0.13.19-561b7a5)
+3. Репозиторий сборки (скрипты, changelog, issues): https://github.com/TerraFirmaGreg-Team/Modpack-Modern
+3. Страница на CurseForge (список изменений по версиям): https://www.curseforge.com/minecraft/modpacks/terrafirmagreg-modern
+4. Любые другие сайты, форумы, гайды и вики модов (TFC, GregTech, AE2, Ad Astra): искать свободно, но всегда сверяй версию Minecraft 1.20.1 и версию сборки.
